@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhishek | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #0f172a; color: #e5e7eb; scroll-behavior: smooth; }
+    header { background: #020617; padding: 20px; position: sticky; top: 0; z-index: 100; }
+    nav { display: flex; justify-content: space-between; align-items: center; }
+    nav a { color: #e5e7eb; margin: 0 12px; text-decoration: none; font-weight: bold; position: relative; }
+    nav a::after { content:''; position:absolute; left:0; bottom:-5px; width:0; height:2px; background:#38bdf8; transition:width .3s; }
+    nav a:hover::after { width:100%; }
+
+    section { padding: 70px 10%; }
+    h1, h2 { color: #38bdf8; margin-bottom: 15px; animation: fadeInUp 1s ease forwards; }
+
+    /* HERO */
+    .home { min-height: 90vh; display: flex; flex-direction: column; justify-content: center; animation: fadeIn 1.5s ease forwards; }
+    .home h1 { font-size: 42px; }
+    #typing { color:#e5e7eb; font-weight:bold; margin-top:10px; }
+    .home-buttons a {
+      display: inline-block; margin-right: 15px; margin-top: 20px;
+      padding: 12px 22px; border-radius: 25px; text-decoration: none; font-weight: bold;
+      transition: transform .3s, box-shadow .3s;
+    }
+    .home-buttons a:hover { transform: translateY(-3px); box-shadow: 0 0 15px rgba(56,189,248,.5); }
+    .btn-primary { background: #38bdf8; color: #020617; }
+    .btn-outline { border: 2px solid #38bdf8; color: #38bdf8; }
+
+    /* PROJECTS */
+    .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .project-card {
+      background: #020617; padding: 20px; border-radius: 15px;
+      opacity: 0; transform: translateY(30px);
+      animation: fadeInUp 1s ease forwards;
+    }
+    .project-card:nth-child(1){animation-delay:.2s}
+    .project-card:nth-child(2){animation-delay:.4s}
+    .project-card:nth-child(3){animation-delay:.6s}
+    .project-card:hover { box-shadow: 0 0 20px rgba(56,189,248,.3); }
+
+    /* SKILLS */
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 15px; }
+    .skill {
+      background: #020617; padding: 15px; border-radius: 12px; text-align: center; font-weight: bold;
+      transition: transform .3s, box-shadow .3s;
+    }
+    .skill:hover { transform: scale(1.05); box-shadow: 0 0 15px rgba(56,189,248,.4); }
+
+    /* CONTACT */
+    .contact-links a { display:inline-block; margin-right:15px; margin-top:10px; color:#38bdf8; text-decoration:none; font-weight:bold; transition:opacity .3s; }
+    .contact-links a:hover { opacity:.7 }
+
+    footer { text-align:center; padding:20px; background:#020617; margin-top:40px; animation: fadeIn 2s ease forwards; }
+
+.profile-img{
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid #38bdf8;
+  margin-bottom:20px;
+  animation: fadeInUp 1.5s ease forwards;
+}
+
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+@keyframes fadeInUp { from{opacity:0; transform:translateY(20px)} to{opacity:1; transform:translateY(0)} }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h2>Abhishek</h2>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#cyber">Cyber</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<section id="home" class="home">
+  <img src="profile.jpg" alt="Profile" class="profile-img" />
+  <h1>Hi, I'm Abhishek 👋</h1>
+  <p id="typing"></p>
+  <p>I build real-world projects using Web & Programming technologies.</p>
+  <div class="home-buttons">
+    <a href="#projects" class="btn-primary">View Projects</a>
+    <a href="#contact" class="btn-outline">Hire Me</a>
+    <a href="resume.pdf" class="btn-primary" download>📄 Resume</a>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="project-grid">
+    <div class="project-card">
+      <h3>🛒 MyShop</h3>
+      <span>E-commerce Website</span>
+      <p>Online shopping website with product listing and UI features.</p>
+      <a href="https://github.com/createrraghu/myshop" target="_blank">GitHub →</a>
+    </div>
+
+    <div class="project-card">
+      <h3>🤖 Raghu Chatbot</h3>
+      <span>Python Chatbot</span>
+      <p>AI-based chatbot built using Python for interactive conversations.</p>
+      <a href="https://github.com/createrraghu/raghuchatbot" target="_blank">GitHub →</a>
+    </div>
+
+    <div class="project-card">
+      <h3>🧮 Neon Calculator</h3>
+      <span>JavaScript UI Project</span>
+      <p>Stylish neon-themed calculator using HTML, CSS & JS.</p>
+      <a href="https://github.com/createrraghu/neon-calculator" target="_blank">GitHub →</a>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">Python</div>
+    <div class="skill">Git & GitHub</div>
+    <div class="skill">Responsive Web Design</div>
+  </div>
+</section>
+
+<section id="cyber">
+  <h2>Cyber Security (Learning)</h2>
+  <div class="skills-grid">
+    <div class="skill">Cyber Security Fundamentals</div>
+    <div class="skill">Networking Basics</div>
+    <div class="skill">Linux (Basics)</div>
+    <div class="skill">Ethical Hacking (Learning)</div>
+    <div class="skill">Web Security Basics</div>
+  </div>
+  <p style="margin-top:15px; color:#94a3b8;">
+    Actively learning cyber security concepts with a focus on web security and practical fundamentals.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Let’s work together or discuss opportunities 🚀</p>
+  <div class="contact-links">
+    <a href="mailto:rajabhihek972@gmail.com">📧 Email</a>
+    <a href="https://github.com/createrraghu" target="_blank">🐙 GitHub</a>
+    <a href="https://wa.me/916206406054" target="_blank">📱 WhatsApp</a>
+    <a href="https://www.linkedin.com/in/abhishek-raj-97669836b" target="_blank">💼 LinkedIn</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Abhishek | Portfolio</p>
+</footer>
+
+<script>
+  const text = "BTech CSE Student | Web Developer | Programmer";
+  let i = 0;
+  function typeEffect(){
+    if(i < text.length){
+      document.getElementById('typing').innerHTML += text.charAt(i);
+      i++;
+      setTimeout(typeEffect, 60);
+    }
+  }
+  typeEffect();
+</script>
+
+<script>
+  // typing animation
+  const text = "BTech CSE Student | Web Developer | Programmer";
+  let i = 0;
+  function typeEffect(){
+    if(i < text.length){
+      document.getElementById('typing').innerHTML += text.charAt(i);
+      i++;
+      setTimeout(typeEffect, 60);
+    }
+  }
+  typeEffect();
+
+  // scroll reveal
+  const cards = document.querySelectorAll('.project-card, .skill');
+  const reveal = () => {
+    cards.forEach(card => {
+      const top = card.getBoundingClientRect().top;
+      if(top < window.innerHeight - 100){
+        card.style.opacity = 1;
+        card.style.transform = 'translateY(0)';
+      }
+    })
+  }
+  window.addEventListener('scroll', reveal);
+  reveal();
+</script>
+</body>
+</html>
